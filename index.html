@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Custom Survey Form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <h1 id="title">User Experience Feedback Survey</h1>
+
+  <p id="description">
+    Please take a moment to complete this short survey. Your feedback helps improve our services!
+  </p>
+
+  <form id="survey-form">
+
+    <!-- NAME -->
+    <label id="name-label" for="name">Your Full Name:</label>
+    <input
+      id="name"
+      type="text"
+      placeholder="Enter your name"
+      required
+    />
+
+    <!-- EMAIL -->
+    <label id="email-label" for="email">Email Address:</label>
+    <input
+      id="email"
+      type="email"
+      placeholder="example@domain.com"
+      required
+    />
+
+    <!-- NUMBER -->
+    <label id="number-label" for="number">How many surveys have you taken before?</label>
+    <input
+      id="number"
+      type="number"
+      min="0"
+      max="100"
+      placeholder="0–100"
+      required
+    />
+
+    <!-- DROPDOWN -->
+    <label for="dropdown">How did you hear about us?</label>
+    <select id="dropdown">
+      <option value="social">Social Media</option>
+      <option value="friend">A Friend</option>
+      <option value="other">Other</option>
+    </select>
+
+    <!-- RADIO BUTTONS -->
+    <p>How would you rate your overall experience?</p>
+    <label>
+      <input type="radio" name="experience" value="good" />
+      Good
+    </label>
+    <label>
+      <input type="radio" name="experience" value="average" />
+      Average
+    </label>
+    <label>
+      <input type="radio" name="experience" value="poor" />
+      Poor
+    </label>
+
+    <!-- CHECKBOXES -->
+    <p>Which features would you like to see added? (Select all that apply)</p>
+    <label>
+      <input type="checkbox" value="darkmode" />
+      Dark Mode
+    </label>
+    <label>
+      <input type="checkbox" value="notifications" />
+      Email Notifications
+    </label>
+    <label>
+      <input type="checkbox" value="mobile" />
+      Improved Mobile Layout
+    </label>
+
+    <!-- TEXTAREA -->
+    <label for="comments">Additional Comments:</label>
+    <textarea id="comments" placeholder="Your feedback here..."></textarea>
+
+    <!-- SUBMIT BUTTON -->
+    <button id="submit" type="submit">Submit Survey</button>
+
+  </form>
+
+</body>
+</html>
